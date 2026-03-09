@@ -23,11 +23,29 @@ const App = () => {
     }
   ];
 
+  React.useEffect(() => {
+    const observerOptions = {
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, observerOptions);
+
+    const revealElements = document.querySelectorAll('.reveal');
+    revealElements.forEach(el => observer.observe(el));
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <div className="portfolio">
       <nav>
-        <div className="container" style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%'}}>
-          <div className="logo">Bhawana.dev</div>
+        <div className="container" style={{display: 'flex', justifyContent: 'center', alignItems: 'center', width: '100%'}}>
           <ul className="nav-links">
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
@@ -53,7 +71,7 @@ const App = () => {
           </div>
         </section>
 
-        <section id="skills" className="container">
+        <section id="skills" className="container reveal">
           <h2 className="section-title">Technical Expertise</h2>
           <div className="skills-grid">
             {skills.map((skill, index) => (
@@ -65,7 +83,7 @@ const App = () => {
           </div>
         </section>
 
-        <section id="projects" className="container">
+        <section id="projects" className="container reveal">
           <h2 className="section-title">Personal Projects</h2>
           <div className="projects-grid">
             {projects.map((project, index) => (
