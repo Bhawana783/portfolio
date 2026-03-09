@@ -1,8 +1,8 @@
 import React from 'react';
+import profilePic from './assets/profile.png';  
 import './index.css';
 
 const App = () => {
-  const profilePic = "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&q=80&w=1000"; // Placeholder professional profile
   const skills = [
     { name: 'Python', icon: '🐍' },
     { name: 'Kafka', icon: '📡' },
@@ -17,40 +17,16 @@ const App = () => {
   const projects = [
     {
       title: 'Banking End-to-End Pipeline',
-      description: 'A robust CDC and streaming ingestion pipeline featuring Kafka and Postgres for real-time banking data processing.',
+      description: 'A robust CDC and streaming ingestion pipeline featuring Kafka and Postgres for real-time banking data processing. Demonstrates end-to-end data flow and architectural principles.',
       tags: ['Python', 'Kafka', 'Postgres', 'CDC'],
       link: 'https://github.com/Bhawana783/Banking-end-to-end-pipelines'
-    },
-    {
-      title: 'ArtVerse',
-      description: 'A professional platform to showcase and fund art, built with modern JavaScript frameworks.',
-      tags: ['JavaScript', 'Web3', 'Node.js'],
-      link: 'https://github.com/Bhawana783/ArtVerse'
-    },
-    {
-      title: 'DigiManager',
-      description: 'A powerful utility application designed for efficient management and productivity.',
-      tags: ['Kotlin', 'Android', 'Firebase'],
-      link: 'https://github.com/Bhawana783/DigiManager'
-    },
-    {
-      title: 'Muskan',
-      description: 'A social impact Android app connecting food donors with those in need to reduce food waste.',
-      tags: ['Java', 'Android', 'API'],
-      link: 'https://github.com/Bhawana783/Muskan--The-joy-of-giving-by-nature'
-    },
-    {
-      title: 'PlantaeLand',
-      description: 'An interactive Android application focused on plant enthusiasts and botanical data.',
-      tags: ['Kotlin', 'Android', 'UI/UX'],
-      link: 'https://github.com/Bhawana783/PlantaeLand'
     }
   ];
 
   return (
     <div className="portfolio">
       <nav>
-        <div className="container">
+        <div className="container" style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%'}}>
           <div className="logo">Bhawana.dev</div>
           <ul className="nav-links">
             <li><a href="#about">About</a></li>
@@ -64,16 +40,16 @@ const App = () => {
       <main>
         <section id="about" className="container hero">
           <div className="hero-content">
-            <h1 className="hero-title">High-Performance <br /><span style={{color: 'var(--accent-color)'}}>Data Engineering</span></h1>
+            <h1 className="hero-title">Aspiring <br /><span style={{color: 'var(--accent-color)'}}>Data Engineer</span></h1>
             <p className="hero-subtitle">
-              Passionate Data Engineer specializing in building scalable pipelines, 
-              real-time data streaming, and robust backend architectures. 
-              Turning complex data into actionable insights.
+              Hi, I'm <strong>Bhawana Kumari</strong>. I'm a <strong>second-year student</strong> with a deep passion for Data Engineering. 
+              I focus on building scalable pipelines, real-time data streaming, and exploring robust backend architectures. 
+              Eager to learn and contribute to the evolution of data-driven systems.
             </p>
-            <a href="#projects" className="project-link" style={{fontSize: '1.2rem', padding: '12px 24px', background: 'var(--accent-color)', color: 'white', borderRadius: '8px', textDecoration: 'none'}}>View My Work</a>
+            <a href="#projects" className="project-link" style={{fontSize: '1.2rem', padding: '12px 24px', background: 'var(--accent-color)', color: 'white', borderRadius: '8px', textDecoration: 'none'}}>My Key Project</a>
           </div>
           <div className="hero-image">
-            <img src={profilePic} alt="Bhawana Profile" />
+            <img src={profilePic} alt="Bhawana Kumari Profile" />
           </div>
         </section>
 
@@ -120,7 +96,7 @@ const App = () => {
             <a href="#" onClick={(e) => e.preventDefault()}>Twitter</a>
           </div>
           <p style={{marginTop: '2rem', fontSize: '0.9rem', color: 'var(--text-secondary)'}}>
-            © 2026 Bhawana. Built with Passion & Data.
+            © 2026 Bhawana Kumari. Built with Passion & Data.
           </p>
         </div>
       </footer>

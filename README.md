@@ -1,10 +1,10 @@
 # Bhawana's Professional Data Engineering Portfolio
 
-A premium, professional portfolio showcasing expertise in **Data Engineering**, built with **React**, **Vite**, and **Vanilla CSS**.
+A professional portfolio for **Bhawana Kumari**, an aspiring Data Engineer and **second-year student**.
 
 ## ✨ Features
 - **Light Blue Theme**: A clean, modern aesthetic tailored for professional roles.
-- **Project Showcase**: Highlights key Data Engineering and Software Development projects.
+- **Key Project Showcase**: Highlights the central **Banking End-to-End Pipeline** project.
 - **Responsive Design**: Optimized for mobile, tablet, and desktop screens.
 - **Glassmorphism & Animations**: Subtle UI touches for a premium feel.
 
