@@ -1,16 +1,54 @@
-# React + Vite
+# Bhawana's Professional Data Engineering Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium, professional portfolio showcasing expertise in **Data Engineering**, built with **React**, **Vite**, and **Vanilla CSS**.
 
-Currently, two official plugins are available:
+## ✨ Features
+- **Light Blue Theme**: A clean, modern aesthetic tailored for professional roles.
+- **Project Showcase**: Highlights key Data Engineering and Software Development projects.
+- **Responsive Design**: Optimized for mobile, tablet, and desktop screens.
+- **Glassmorphism & Animations**: Subtle UI touches for a premium feel.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠️ Tech Stack
+- **Frontend**: React, Vite
+- **Styling**: Vanilla CSS (Custom Tokens)
+- **Deployment**: Ready for GitHub Pages / Vercel / Netlify
 
-## React Compiler
+## 🚀 Getting Started
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+### Prerequisites
+- [Node.js](https://nodejs.org/) (v18 or higher)
+- npm or yarn
 
-## Expanding the ESLint configuration
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Bhawana783/portfolio.git
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd portfolio
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Building for Production
+To create a production-ready build:
+```bash
+npm run build
+```
+The output will be in the `dist/` directory.
+
+## 📈 Featured Skills
+- **Data Pipelines**: Python, Kafka, Spark, CDC
+- **Databases**: Postgres, SQL, Firebase
+- **DevOps**: Docker, Git, CI/CD
+- **Development**: Kotlin, Java, JavaScript, React
+
+## 📄 License
+This project is licensed under the MIT License.

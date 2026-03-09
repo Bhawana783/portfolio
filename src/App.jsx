@@ -1,8 +1,8 @@
 import React from 'react';
-import profilePic from './assets/profile.png';
 import './index.css';
 
 const App = () => {
+  const profilePic = "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&q=80&w=1000"; // Placeholder professional profile
   const skills = [
     { name: 'Python', icon: '🐍' },
     { name: 'Kafka', icon: '📡' },
