@@ -37,6 +37,14 @@ A professional portfolio for **Bhawana Kumari**, an aspiring Data Engineer and *
    npm run dev
    ```
 
+### Optional: Configure GitHub AI Project Source
+The portfolio automatically fetches AI-related repositories from GitHub.
+
+Create a `.env` file in the project root to change the source account:
+```bash
+VITE_GITHUB_USERNAME=your-github-username
+```
+
 ### Building for Production
 To create a production-ready build:
 ```bash

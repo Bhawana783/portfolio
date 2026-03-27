@@ -238,6 +238,12 @@ nav {
   font-weight: 600;
 }
 
+.project-meta {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+}
+
 /* Footer */
 footer {
   background: var(--primary-color);
